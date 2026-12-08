@@ -16,12 +16,14 @@ h1 {
   color: rebeccapurple;
   text-align: center;
   font-size: 90px;
+	margin-bottom: -40px;
+	margin-top: -28px;
 }
 
 h2{
 	text-align: center;
 	font-size: 25px;
-	margin-top: -20px;
+	margin-top: -30px;
 }
 
 h3{
@@ -39,7 +41,6 @@ p{
 	color: rebeccapurple;
 	text-align: center;
 	font-size: 40px;
-	margin-top: -50px;
 }
 
 
@@ -49,29 +50,69 @@ img {
   margin-top: -35px;
 }
 
+li {
+	list-style-type: none;
+	flex: 0 10 100%
+}
+
+li {
+	scroll-snap-align: center;
+}
+
+ul {
+	width: 100vw;
+	height: 325px;
+	padding: 10px;
+	display: flex;
+	gap: 4vw;
+}
+
+ul {
+	overflow-x: scroll;
+	scroll-snap-type: x mandatory;
+}
+
+header {
+	position: relative;
+	position: static;
+}
+
 </style>
-<h1><strong>Gio Mendoza</strong></h1>
-<p><strong>Photography Works</strong></p>
-<h2><a href="index.html">Main Page</a></h2>
-<h4>Butterflies in Winter</h4>
-<img src="Butterfly_Sign_Watermarked.jpg" alt="Composition using faux double exposure" height="600" width="505">
-<span></span>
+<header>
+	<h1><strong>Gio Mendoza</strong></h1>
+	<p><strong>Photography Works</strong></p>
+	<h2><a href="index.html">Main Page</a></h2>
+</header>
+<div>
+	<h3>Visual Arts Portfolio</h3>
+	<ul>
+	<li>
+		<h4>Winter Butterflies</h4>
+		<img src="photography-samples-watermarked\Butterfly_Sign_Watermarked.jpg" alt="Composition using faux double exposure" height="300" width="255">
+	</li>
 
-<h4>Neon Jay</h4>
-<img src="Neon_Jeff_Watermarked.jpg" alt="Hgih contrast and exposure photo" height="650" width="505">
-<span></span>
+	<li>
+		<h4>Neon Jay</h4>
+		<img src="photography-samples-watermarked\Neon_Jay_Watermarked.jpg" alt="Hgih contrast and exposure photo" height="325" width="255">
+	</li>
 
-<h4>Radiance</h4>
-<img src="Radiance_Watermarked.jpg" alt="High temp fire warpping the lens" height="650" width="505">
-<span></span>
+	<li>
+		<h4>Radiance</h4>
+		<img src="photography-samples-watermarked\Radiance_Watermarked.jpg" alt="High temp fire warpping the lens" height="325" width="255">
+	</li>
+	
 
-<h4>Freedom</h4>
-<img src="Freedom_Watermarked.jpg" alt="Low warm light, fight club style" height="650" width="505">
-<span></span>
+	<li>
+		<h4>Freedom</h4>
+		<img src="photography-samples-watermarked\Freedom_Watermarked.jpg" alt="Low warm light, fight club style" height="325" width="255">
+	</li>
 
-<h4>Skum</h4>
-<img src="Skum_Watermarked.jpg" alt="Someone expressed their thoughts, I captured them" height="650" width="900">
-<span></span>
 
+	<li>
+		<h4>Skum</h4>
+		<img src="photography-samples-watermarked\Skum_Watermarked.jpg" alt="Someone expressed their thoughts, I captured them" height="325" width="450">
+	</li>
+</ul>
+</div>
 </body>
 </html>
